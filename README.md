@@ -1,17 +1,20 @@
-# GACE Estudio — v0.3.0 (fase 3)
-Prototipo técnico. No es aún la V1 de estudio. Sin dependencias externas.
+# GACE Estudio v0.4.0 — Motor de aprendizaje
 
-## Publicación gratuita propuesta
-1. En GitHub crea un repositorio público llamado `gace-estudio` (no subas datos privados).
-2. Extrae el ZIP y sube los archivos de esta carpeta a la raíz del repositorio.
-3. En Settings > Pages, selecciona Deploy from a branch, main y / (root), y guarda.
-4. Abre la URL HTTPS que GitHub Pages indique. En Chrome Android usa Instalar aplicación o Añadir a pantalla de inicio.
-5. Abre la aplicación con conexión y espera a que indique recursos offline preparados. Prueba después en modo avión.
+Actualización de v0.3.0. Antes de actualizar, exporta una copia completa desde la aplicación. Sube todos los archivos de esta carpeta a la raíz del mismo repositorio GitHub Pages, sustituyendo los anteriores. Mantén la URL. No borres datos del navegador ni desinstales la PWA. Tras el despliegue, cierra todas las pestañas de GACE y la aplicación, abre de nuevo con conexión; puede ser necesario repetir el cierre/apertura cuando el nuevo service worker esté preparado. Comprueba el pie de pantalla v0.4.0.
 
-No abras index.html directamente como archivo: los módulos y el service worker necesitan un servidor. Para pruebas locales, desde esta carpeta ejecuta `python -m http.server 8000` y abre http://localhost:8000.
+## Cambios
+- Mismo nombre de IndexedDB, versión 1, almacenes y formato JSON que v0.3.0. La sesión se guarda en settings, los repasos en reviews y la programación en cardProgress.
+- Inicio: pendientes y nuevas; Estudio: pendientes, nuevas (hasta 10 por sesión), repaso libre por bloque/texto y tamaño. Pregunta permanece al revelar respuesta, con norma y mnemotecnia vinculada.
+- Cada valoración guarda progreso, historial y sesión en una transacción. Fallo: una repetición adicional por tarjeta en la sesión; mañana vuelve a estar pendiente. Duda: retrocede un nivel y repasa mañana. Acierto: 1/3/7/15/30 días desde el último repaso programado; un acierto anticipado o de refuerzo no adelanta el nivel. Fechas según calendario local.
+- Crear, editar, buscar y archivar tarjetas. Cambios de pregunta o respuesta locales reinician consolidación de forma conservadora; mantienen historial. Importaciones mantienen las reglas anteriores. Las tarjetas archivadas no se estudian.
+- Estadísticas básicas de tarjetas. Test interactivo, conversor completo y cuaderno de errores avanzado pendientes.
 
-## Prueba de aceptación
-Desde Inicio, Importar contenidos, selecciona demo.json, Validar y Confirmar. Debe mostrar cuatro nuevos elementos. Repite: cuatro duplicados, cero nuevos. Consulta las tarjetas y errores. Exporta una copia completa, restáurala, y comprueba los datos tras recargar sin conexión. Prueba volver y tema oscuro. Los datos demo son ficticios; no uses el banco para estudiar todavía.
+## Pruebas en Android
+1. Comprueba que los contenidos anteriores permanecen. En Estudio, abre Tarjetas nuevas; revela y responde. Comprueba pregunta visible y mnemotecnia.
+2. Marca No sabía: debe reaparecer una vez. Marca Lo sabía en refuerzo; debe quedar para mañana.
+3. Crea una tarjeta nueva; inicia sesión, revela y cierra la aplicación. Reabre y continúa desde Inicio.
+4. Comprueba repaso libre, edición y archivo/reactivación. Comprueba modo avión.
+5. Exporta una copia nueva. No restaures una copia antigua encima de datos reales sin guardar antes una copia actual.
 
-## Alcance y límites
-Navegación, IndexedDB, manifest, caché offline, consulta, importación JSON versionada, detección exacta, revisión de conflictos, copia completa y restauración. Los conflictos bloquean la importación hasta corregir el archivo. Las coincidencias por concepto son avisos, no detección semántica. Falta motor de estudio, edición manual, conversor completo, test, informes de resultados y estadísticas de aprendizaje. La base está preparada, pero no se ha probado una migración real entre versiones. No se ha publicado ni probado en Android. Pruebas estáticas de JS y lógica de intercambio realizadas; prueba de navegador bloqueada por la política del entorno. Usa un dispositivo principal y copias externas; restaurar sustituye datos, no fusiona progresos.
+## Verificación del desarrollo
+Sintaxis JavaScript y pruebas unitarias de programación, reintento, importación de paquete antiguo y formato de copia correctas. La navegación automatizada Chromium fue bloqueada por la política del entorno; no se ha verificado la actualización real ni la persistencia en Android. Evita editar desde varias pestañas simultáneas. El banco jurídico de 30 tarjetas se entregará aparte tras su validación normativa.
