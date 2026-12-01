@@ -36,3 +36,13 @@ Actualizar todos los archivos del mismo repositorio, previa copia de seguridad. 
 - Informe Markdown, copia al portapapeles (alternativa de descarga) y JSON de resultados, con historial seleccionado y resumen actual. El JSON de resultados es para análisis, no para restaurar ni importar contenidos. La copia de seguridad completa mantiene su formato anterior.
 - Separación de 24 px y divisor antes de las acciones de corrección del test.
 - Sin cambios en IndexedDB. Conserva la dirección web y haz una copia antes de actualizar.
+
+
+## v0.8.0 — Rediseño UX/UI
+
+- Navegación contextual: flecha en listados y fichas, X para salir de tareas y sesiones; pestañas ocultas durante el estudio y test.
+- Inicio compacto, acciones rápidas, colores secundarios y navegación con iconos SVG. La versión y el estado offline se consultan en Ajustes.
+- Listados con búsqueda, filtros conservados durante la sesión de uso y menú de tres puntos. Los errores retirados se conservan en la base con `dismissed: true`; se pueden recuperar desde el filtro Retirados, y un nuevo fallo o señal frágil los reabre. No se eliminan intentos históricos.
+- Valoraciones de tarjetas fijas abajo, con fecha de próximo repaso calculada por el motor existente.
+- Conversor con dos vistas. No se ha modificado el esquema IndexedDB.
+- Antes de actualizar, exportar copia completa. Validar en Android la navegación contextual, retroceso del sistema, filtros, retirada/deshacer y reapertura de errores, compatibilidad y offline.
