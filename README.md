@@ -18,3 +18,9 @@ Actualización de v0.3.0. Antes de actualizar, exporta una copia completa desde 
 
 ## Verificación del desarrollo
 Sintaxis JavaScript y pruebas unitarias de programación, reintento, importación de paquete antiguo y formato de copia correctas. La navegación automatizada Chromium fue bloqueada por la política del entorno; no se ha verificado la actualización real ni la persistencia en Android. Evita editar desde varias pestañas simultáneas. El banco jurídico de 30 tarjetas se entregará aparte tras su validación normativa.
+
+## v0.5.0 — Herramientas mnemotécnicas
+Actualización sobre v0.4.0: misma base IndexedDB y mismo esquema de intercambio v1. Exporta una copia antes de actualizar. Sube todos los archivos a la raíz del mismo repositorio; no borres los datos locales.
+En Recursos: Conversor fonético (número a palabra/combinación y viceversa), Casillero mental 0–99, Diccionario mnemotécnico. Selecciona una propuesta para guardarla, elige su estado y vincula tarjetas. Una sola asociación preferida/consolidada por número al editar localmente. Las asociaciones candidatas no se convierten en preferidas automáticamente. Las importaciones antiguas siguen aceptándose; los conflictos de preferencias importadas se pueden resolver editándolas.
+Diccionario inicial de elaboración propia: listado limitado de palabras candidatas, no un diccionario normativo ni exhaustivo. El análisis es ortográfico conservador para español peninsular; rechaza grafías ambiguas como LL, C ante E/I y V, y no resuelve pronunciaciones particulares. Las combinaciones no son frases gramaticales. Las valoraciones de eficacia son manuales.
+Pruebas realizadas con Node: sintaxis JS, ejemplos y casos negativos del código fonético, coincidencia exacta de propuestas, paquete demo antiguo, duplicados y formato de copia. Pendiente prueba integral en Android y restauración real.
