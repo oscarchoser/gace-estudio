@@ -27,3 +27,12 @@ Pruebas realizadas con Node: sintaxis JS, ejemplos y casos negativos del código
 
 ## v0.6.0 — Test y errores
 Actualizar todos los archivos del mismo repositorio, previa copia de seguridad. IndexedDB y JSON schemaVersion siguen en 1. Se retira el casillero de la interfaz sin borrar mnemotecnias. Test con filtros, aprendizaje/evaluación, seguridad, puntuación configurable y sesiones reanudables. Se registran errores de test al finalizar y de tarjetas al valorar; se agrupan por conceptId si existe. Las reglas se editan manualmente o proceden de contenidos importados; no se generan por IA. Tres días distintos de recuperación segura sin fallo/duda consolidan un error. El tiempo del test incluye pausas. Los datos de preguntas se congelan al iniciar el test. Las preguntas antiguas sin procedencia quedan sin clasificar. Prueba con demo.json o crea preguntas propias; no incluye banco oficial nuevo. Verificar en Android la actualización, modos de test, registro de errores, edición y offline. Pruebas de lógica y sintaxis ejecutadas; prueba de navegador no completada.
+
+## v0.7.0 — Estadísticas e integración
+- Progreso: cuatro vistas, filtros de 7/30 días, historial completo y fechas personalizadas.
+- Resultados de test agrupados por fecha de finalización, usando las preguntas congeladas y penalización de cada sesión. Recuperaciones por fecha local de revisión. Las muestras inferiores a 10 intentos se señalan.
+- El estado de tarjetas, previsión y cuaderno son actuales, no reconstrucciones históricas. Los errores superados son acumulados; las versiones anteriores no registraban transiciones completas del cuaderno.
+- Debilidades por tema: señales ponderadas por tipo de fallo y prioridad A-D; no estiman probabilidad de aprobar. Cobertura por revisión actual de preguntas activas, no del temario.
+- Informe Markdown, copia al portapapeles (alternativa de descarga) y JSON de resultados, con historial seleccionado y resumen actual. El JSON de resultados es para análisis, no para restaurar ni importar contenidos. La copia de seguridad completa mantiene su formato anterior.
+- Separación de 24 px y divisor antes de las acciones de corrección del test.
+- Sin cambios en IndexedDB. Conserva la dirección web y haz una copia antes de actualizar.
