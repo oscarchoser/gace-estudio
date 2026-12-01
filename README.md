@@ -46,3 +46,10 @@ Actualizar todos los archivos del mismo repositorio, previa copia de seguridad. 
 - Valoraciones de tarjetas fijas abajo, con fecha de próximo repaso calculada por el motor existente.
 - Conversor con dos vistas. No se ha modificado el esquema IndexedDB.
 - Antes de actualizar, exportar copia completa. Validar en Android la navegación contextual, retroceso del sistema, filtros, retirada/deshacer y reapertura de errores, compatibilidad y offline.
+
+## v0.9.0
+- Navegación contextual desde el punto de entrada, estado de pantalla guardado por sesión del navegador.
+- Repaso diario combina tarjetas vencidas y refuerzos de memoria pendientes; coincidencia exacta de pregunta/respuesta evita duplicar una tarjeta vinculada. Los test no consolidan errores por sí solos.
+- Sesiones estimadas de 5/15/30 minutos (2 elementos por minuto) o completas; no son temporizadores.
+- En Ajustes > Reiniciar datos de prueba se solicita confirmación y se descarga copia completa; se eliminan historiales, errores y sesiones, y contenidos con prefijo demo-. Conserva los demás contenidos. Hacer antes de importar el paquete real; las tarjetas de prueba creadas manualmente se pueden archivar.
+- No se ha modificado la versión de IndexedDB. Revisar restauración y navegación real en Android.
