@@ -1,1 +1,848 @@
-{"format":"gace-study","schemaVersion":1,"type":"content","packageId":"catalog-v1","cards":[],"visuals":[]}
+{
+  "format": "gace-study",
+  "schemaVersion": 1,
+  "type": "content",
+  "packageId": "catalog-s001",
+  "title": "Materiales S-001",
+  "cards": [
+    {
+      "revision": 1,
+      "block": "IV",
+      "topic": "Fundamentos presupuestarios",
+      "conceptId": "l47-a32-def",
+      "priority": "A",
+      "legalSource": {
+        "law": "Ley 47/2003",
+        "article": "32",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+      },
+      "mnemonicIds": [
+        "s001-ccs"
+      ],
+      "sourceSession": "S-001.1",
+      "id": "l47-a32-def-c",
+      "front": "Completa la definición de los PGE: ¿expresión de qué, cómo y de quién?",
+      "back": "Expresión cifrada, conjunta y sistemática de los derechos y obligaciones a liquidar durante el ejercicio por cada uno de los órganos y entidades que forman parte del sector público estatal.",
+      "explanation": "CIclista CON SIStema; derechos y obligaciones a liquidar durante el ejercicio.",
+      "knowledgeType": "literal",
+      "status": "active"
+    },
+    {
+      "revision": 1,
+      "block": "IV",
+      "topic": "Fundamentos presupuestarios",
+      "conceptId": "l47-a46-lim",
+      "priority": "A",
+      "legalSource": {
+        "law": "Ley 47/2003",
+        "article": "46",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+      },
+      "mnemonicIds": [],
+      "sourceSession": "S-001.1",
+      "id": "l47-a46-lim-c",
+      "front": "¿La existencia de liquidez permite gastar por encima del crédito limitativo?",
+      "back": "No. La disponibilidad de tesorería no sustituye la autorización presupuestaria.",
+      "explanation": "Tener dinero no equivale a tener crédito.",
+      "knowledgeType": "memorization",
+      "status": "active"
+    },
+    {
+      "revision": 1,
+      "block": "IV",
+      "topic": "Fundamentos presupuestarios",
+      "conceptId": "l47-a33-ing",
+      "priority": "A",
+      "legalSource": {
+        "law": "Ley 47/2003",
+        "article": "33",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+      },
+      "mnemonicIds": [],
+      "sourceSession": "S-001.1",
+      "id": "l47-a33-ing-c",
+      "front": "En un presupuesto limitativo, ¿los ingresos previstos son un límite máximo de recaudación?",
+      "back": "No, son estimaciones.",
+      "explanation": "Ingreso estima; crédito limita.",
+      "knowledgeType": "memorization",
+      "status": "active"
+    },
+    {
+      "revision": 1,
+      "block": "IV",
+      "topic": "Fundamentos presupuestarios",
+      "conceptId": "l47-a40-clas",
+      "priority": "A",
+      "legalSource": {
+        "law": "Ley 47/2003",
+        "article": "40",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+      },
+      "mnemonicIds": [
+        "s001-ope"
+      ],
+      "sourceSession": "S-001.1",
+      "id": "l47-a40-clas-c",
+      "front": "¿Cuáles son las tres clasificaciones de los estados de gastos?",
+      "back": "Orgánica, por programas y económica.",
+      "explanation": "",
+      "knowledgeType": "memorization",
+      "status": "active"
+    },
+    {
+      "revision": 1,
+      "block": "IV",
+      "topic": "Fundamentos presupuestarios",
+      "conceptId": "l47-a41-clas",
+      "priority": "A",
+      "legalSource": {
+        "law": "Ley 47/2003",
+        "article": "41",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+      },
+      "mnemonicIds": [
+        "s001-ope"
+      ],
+      "sourceSession": "S-001.1",
+      "id": "l47-a41-clas-c",
+      "front": "¿Cuáles son las clasificaciones de los estados de ingresos?",
+      "back": "Orgánica y económica.",
+      "explanation": "",
+      "knowledgeType": "memorization",
+      "status": "active"
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "topic": "Obligación de resolver y silencio",
+      "conceptId": "l39-a21-ex",
+      "priority": "A",
+      "legalSource": {
+        "law": "Ley 39/2015",
+        "article": "21.1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+      },
+      "mnemonicIds": [
+        "s001-nota"
+      ],
+      "sourceSession": "S-001.2",
+      "id": "l39-a21-ex-c",
+      "front": "¿Qué supuestos exceptúa el art. 21.1 de la obligación general de resolver expresamente?",
+      "back": "Terminación por pacto o convenio; ejercicio de derechos sujeto únicamente a declaración responsable o comunicación.",
+      "explanation": "Pacto/convenio; declaración/comunicación.",
+      "knowledgeType": "memorization",
+      "status": "active"
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "topic": "Obligación de resolver y silencio",
+      "conceptId": "l39-a21-max",
+      "priority": "A",
+      "legalSource": {
+        "law": "Ley 39/2015",
+        "article": "21.2",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+      },
+      "mnemonicIds": [],
+      "sourceSession": "S-001.2",
+      "id": "l39-a21-max-c",
+      "front": "¿Cuál es el límite general del plazo máximo de resolución y notificación?",
+      "back": "Seis meses, salvo plazo mayor establecido por ley o previsto en Derecho de la UE.",
+      "explanation": "",
+      "knowledgeType": "memorization",
+      "status": "active"
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "topic": "Obligación de resolver y silencio",
+      "conceptId": "l39-a21-suple",
+      "priority": "A",
+      "legalSource": {
+        "law": "Ley 39/2015",
+        "article": "21.3",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+      },
+      "mnemonicIds": [],
+      "sourceSession": "S-001.2",
+      "id": "l39-a21-suple-c",
+      "front": "Si la norma reguladora no fija plazo máximo, ¿cuál se aplica?",
+      "back": "Tres meses.",
+      "explanation": "",
+      "knowledgeType": "memorization",
+      "status": "active"
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "topic": "Obligación de resolver y silencio",
+      "conceptId": "l39-a21-oficio",
+      "priority": "A",
+      "legalSource": {
+        "law": "Ley 39/2015",
+        "article": "21.3.a",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+      },
+      "mnemonicIds": [],
+      "sourceSession": "S-001.2",
+      "id": "l39-a21-oficio-c",
+      "front": "¿Desde cuándo se cuenta el plazo máximo en procedimientos iniciados de oficio?",
+      "back": "Desde la fecha del acuerdo de iniciación.",
+      "explanation": "",
+      "knowledgeType": "memorization",
+      "status": "active"
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "topic": "Obligación de resolver y silencio",
+      "conceptId": "l39-a21-solic",
+      "priority": "A",
+      "legalSource": {
+        "law": "Ley 39/2015",
+        "article": "21.3.b",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+      },
+      "mnemonicIds": [],
+      "sourceSession": "S-001.2",
+      "id": "l39-a21-solic-c",
+      "front": "¿Desde cuándo se cuenta el plazo máximo en procedimientos iniciados a solicitud?",
+      "back": "Desde la entrada de la solicitud en el registro electrónico de la Administración u organismo competente para tramitarla.",
+      "explanation": "",
+      "knowledgeType": "memorization",
+      "status": "active"
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "topic": "Obligación de resolver y silencio",
+      "conceptId": "l39-a22-inf",
+      "priority": "A",
+      "legalSource": {
+        "law": "Ley 39/2015",
+        "article": "22.1.d",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+      },
+      "mnemonicIds": [],
+      "sourceSession": "S-001.2",
+      "id": "l39-a22-inf-c",
+      "front": "¿Es obligatoria la suspensión por informe preceptivo y cuál es su límite?",
+      "back": "No, es potestativa; el plazo de suspensión no puede superar tres meses.",
+      "explanation": "Preceptivo el informe no significa obligatoria la suspensión.",
+      "knowledgeType": "memorization",
+      "status": "active"
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "topic": "Obligación de resolver y silencio",
+      "conceptId": "l39-a23-doble",
+      "priority": "A",
+      "legalSource": {
+        "law": "Ley 39/2015",
+        "article": "23.1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+      },
+      "mnemonicIds": [
+        "s001-doble"
+      ],
+      "sourceSession": "S-001.2",
+      "id": "l39-a23-doble-c",
+      "front": "¿Cuál es el límite de la ampliación excepcional del plazo máximo para resolver y notificar?",
+      "back": "La ampliación no puede superar el plazo previsto para tramitar el procedimiento.",
+      "explanation": "NEMO: hasta otro plazo igual.",
+      "knowledgeType": "memorization",
+      "status": "active"
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "topic": "Obligación de resolver y silencio",
+      "conceptId": "l39-a32-mitad",
+      "priority": "A",
+      "legalSource": {
+        "law": "Ley 39/2015",
+        "article": "32.1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+      },
+      "mnemonicIds": [
+        "s001-doble"
+      ],
+      "sourceSession": "S-001.2",
+      "id": "l39-a32-mitad-c",
+      "front": "¿Cuál es el límite general de ampliación de un plazo de trámite, salvo precepto en contrario?",
+      "back": "La mitad del plazo inicial.",
+      "explanation": "MANO: mitad más.",
+      "knowledgeType": "memorization",
+      "status": "active"
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "topic": "Obligación de resolver y silencio",
+      "conceptId": "l39-a24-pos",
+      "priority": "A",
+      "legalSource": {
+        "law": "Ley 39/2015",
+        "article": "24.1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+      },
+      "mnemonicIds": [],
+      "sourceSession": "S-001.2",
+      "id": "l39-a24-pos-c",
+      "front": "¿Cuál es la regla general del silencio en procedimientos iniciados a solicitud?",
+      "back": "Estimatorio, salvo excepciones legales, de Derecho de la UE o internacional aplicable.",
+      "explanation": "Solicitud: positivo como regla, no siempre.",
+      "knowledgeType": "memorization",
+      "status": "active"
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "topic": "Obligación de resolver y silencio",
+      "conceptId": "l39-a25-cad",
+      "priority": "A",
+      "legalSource": {
+        "law": "Ley 39/2015",
+        "article": "25.1.b",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+      },
+      "mnemonicIds": [],
+      "sourceSession": "S-001.2",
+      "id": "l39-a25-cad-c",
+      "front": "¿Qué efecto tiene el vencimiento del plazo sin resolución notificada en procedimientos de oficio sancionadores o de intervención desfavorable?",
+      "back": "Caducidad.",
+      "explanation": "De oficio desfavorable: caducidad.",
+      "knowledgeType": "memorization",
+      "status": "active"
+    }
+  ],
+  "questions": [
+    {
+      "revision": 1,
+      "block": "IV",
+      "topic": "Fundamentos presupuestarios",
+      "conceptId": "l47-a46-lim",
+      "priority": "A",
+      "legalSource": {
+        "law": "Ley 47/2003",
+        "article": "46",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+      },
+      "mnemonicIds": [],
+      "sourceSession": "S-001.1",
+      "id": "l47-a46-lim-q",
+      "statement": "¿La existencia de liquidez permite gastar por encima del crédito limitativo?",
+      "options": [
+        {
+          "id": "0",
+          "text": "No. La disponibilidad de tesorería no sustituye la autorización presupuestaria."
+        },
+        {
+          "id": "1",
+          "text": "Sí, si hay saldo de tesorería"
+        },
+        {
+          "id": "2",
+          "text": "Sí, si el ingreso previsto aumenta"
+        },
+        {
+          "id": "3",
+          "text": "Sí, con autorización verbal"
+        }
+      ],
+      "correctOptionId": "0",
+      "origin": "generated",
+      "explanation": "Tener dinero no equivale a tener crédito."
+    },
+    {
+      "revision": 1,
+      "block": "IV",
+      "topic": "Fundamentos presupuestarios",
+      "conceptId": "l47-a33-ing",
+      "priority": "A",
+      "legalSource": {
+        "law": "Ley 47/2003",
+        "article": "33",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+      },
+      "mnemonicIds": [],
+      "sourceSession": "S-001.1",
+      "id": "l47-a33-ing-q",
+      "statement": "En un presupuesto limitativo, ¿los ingresos previstos son un límite máximo de recaudación?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Sí, siempre"
+        },
+        {
+          "id": "1",
+          "text": "No, son estimaciones."
+        },
+        {
+          "id": "2",
+          "text": "Sí, salvo autorización del Consejo de Ministros"
+        },
+        {
+          "id": "3",
+          "text": "Sí, salvo modificación de crédito"
+        }
+      ],
+      "correctOptionId": "1",
+      "origin": "generated",
+      "explanation": "Ingreso estima; crédito limita."
+    },
+    {
+      "revision": 1,
+      "block": "IV",
+      "topic": "Fundamentos presupuestarios",
+      "conceptId": "l47-a40-clas",
+      "priority": "A",
+      "legalSource": {
+        "law": "Ley 47/2003",
+        "article": "40",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+      },
+      "mnemonicIds": [
+        "s001-ope"
+      ],
+      "sourceSession": "S-001.1",
+      "id": "l47-a40-clas-q",
+      "statement": "¿Cuáles son las tres clasificaciones de los estados de gastos?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Orgánica y económica"
+        },
+        {
+          "id": "1",
+          "text": "Económica y territorial"
+        },
+        {
+          "id": "2",
+          "text": "Orgánica, por programas y económica."
+        },
+        {
+          "id": "3",
+          "text": "Orgánica, funcional y territorial"
+        }
+      ],
+      "correctOptionId": "2",
+      "origin": "generated",
+      "explanation": "Orgánica, por programas y económica."
+    },
+    {
+      "revision": 1,
+      "block": "IV",
+      "topic": "Fundamentos presupuestarios",
+      "conceptId": "l47-a41-clas",
+      "priority": "A",
+      "legalSource": {
+        "law": "Ley 47/2003",
+        "article": "41",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+      },
+      "mnemonicIds": [
+        "s001-ope"
+      ],
+      "sourceSession": "S-001.1",
+      "id": "l47-a41-clas-q",
+      "statement": "¿Cuáles son las clasificaciones de los estados de ingresos?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Orgánica, programas y económica"
+        },
+        {
+          "id": "1",
+          "text": "Solo económica"
+        },
+        {
+          "id": "2",
+          "text": "Por programas y territorial"
+        },
+        {
+          "id": "3",
+          "text": "Orgánica y económica."
+        }
+      ],
+      "correctOptionId": "3",
+      "origin": "generated",
+      "explanation": "Orgánica y económica."
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "topic": "Obligación de resolver y silencio",
+      "conceptId": "l39-a21-max",
+      "priority": "A",
+      "legalSource": {
+        "law": "Ley 39/2015",
+        "article": "21.2",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+      },
+      "mnemonicIds": [],
+      "sourceSession": "S-001.2",
+      "id": "l39-a21-max-q",
+      "statement": "¿Cuál es el límite general del plazo máximo de resolución y notificación?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Seis meses, salvo plazo mayor establecido por ley o previsto en Derecho de la UE."
+        },
+        {
+          "id": "1",
+          "text": "Tres meses sin excepción"
+        },
+        {
+          "id": "2",
+          "text": "Un año"
+        },
+        {
+          "id": "3",
+          "text": "Seis meses sin excepción"
+        }
+      ],
+      "correctOptionId": "0",
+      "origin": "generated",
+      "explanation": "Seis meses, salvo plazo mayor establecido por ley o previsto en Derecho de la UE."
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "topic": "Obligación de resolver y silencio",
+      "conceptId": "l39-a21-suple",
+      "priority": "A",
+      "legalSource": {
+        "law": "Ley 39/2015",
+        "article": "21.3",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+      },
+      "mnemonicIds": [],
+      "sourceSession": "S-001.2",
+      "id": "l39-a21-suple-q",
+      "statement": "Si la norma reguladora no fija plazo máximo, ¿cuál se aplica?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Seis meses"
+        },
+        {
+          "id": "1",
+          "text": "Tres meses."
+        },
+        {
+          "id": "2",
+          "text": "Un mes"
+        },
+        {
+          "id": "3",
+          "text": "Diez días"
+        }
+      ],
+      "correctOptionId": "1",
+      "origin": "generated",
+      "explanation": "Tres meses."
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "topic": "Obligación de resolver y silencio",
+      "conceptId": "l39-a21-oficio",
+      "priority": "A",
+      "legalSource": {
+        "law": "Ley 39/2015",
+        "article": "21.3.a",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+      },
+      "mnemonicIds": [],
+      "sourceSession": "S-001.2",
+      "id": "l39-a21-oficio-q",
+      "statement": "¿Desde cuándo se cuenta el plazo máximo en procedimientos iniciados de oficio?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Desde la notificación del acuerdo"
+        },
+        {
+          "id": "1",
+          "text": "Desde el primer informe"
+        },
+        {
+          "id": "2",
+          "text": "Desde la fecha del acuerdo de iniciación."
+        },
+        {
+          "id": "3",
+          "text": "Desde la propuesta de resolución"
+        }
+      ],
+      "correctOptionId": "2",
+      "origin": "generated",
+      "explanation": "Desde la fecha del acuerdo de iniciación."
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "topic": "Obligación de resolver y silencio",
+      "conceptId": "l39-a21-solic",
+      "priority": "A",
+      "legalSource": {
+        "law": "Ley 39/2015",
+        "article": "21.3.b",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+      },
+      "mnemonicIds": [],
+      "sourceSession": "S-001.2",
+      "id": "l39-a21-solic-q",
+      "statement": "¿Desde cuándo se cuenta el plazo máximo en procedimientos iniciados a solicitud?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Desde su firma"
+        },
+        {
+          "id": "1",
+          "text": "Desde su entrada en cualquier registro, sin más"
+        },
+        {
+          "id": "2",
+          "text": "Desde que se notifica la admisión"
+        },
+        {
+          "id": "3",
+          "text": "Desde la entrada de la solicitud en el registro electrónico de la Administración u organismo competente para tramitarla."
+        }
+      ],
+      "correctOptionId": "3",
+      "origin": "generated",
+      "explanation": "Desde la entrada de la solicitud en el registro electrónico de la Administración u organismo competente para tramitarla."
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "topic": "Obligación de resolver y silencio",
+      "conceptId": "l39-a22-inf",
+      "priority": "A",
+      "legalSource": {
+        "law": "Ley 39/2015",
+        "article": "22.1.d",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+      },
+      "mnemonicIds": [],
+      "sourceSession": "S-001.2",
+      "id": "l39-a22-inf-q",
+      "statement": "¿Es obligatoria la suspensión por informe preceptivo y cuál es su límite?",
+      "options": [
+        {
+          "id": "0",
+          "text": "No, es potestativa; el plazo de suspensión no puede superar tres meses."
+        },
+        {
+          "id": "1",
+          "text": "Obligatoria y sin límite"
+        },
+        {
+          "id": "2",
+          "text": "Obligatoria y máximo seis meses"
+        },
+        {
+          "id": "3",
+          "text": "Potestativa y máximo seis meses"
+        }
+      ],
+      "correctOptionId": "0",
+      "origin": "generated",
+      "explanation": "Preceptivo el informe no significa obligatoria la suspensión."
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "topic": "Obligación de resolver y silencio",
+      "conceptId": "l39-a23-doble",
+      "priority": "A",
+      "legalSource": {
+        "law": "Ley 39/2015",
+        "article": "23.1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+      },
+      "mnemonicIds": [
+        "s001-doble"
+      ],
+      "sourceSession": "S-001.2",
+      "id": "l39-a23-doble-q",
+      "statement": "¿Cuál es el límite de la ampliación excepcional del plazo máximo para resolver y notificar?",
+      "options": [
+        {
+          "id": "0",
+          "text": "La mitad del plazo inicial"
+        },
+        {
+          "id": "1",
+          "text": "La ampliación no puede superar el plazo previsto para tramitar el procedimiento."
+        },
+        {
+          "id": "2",
+          "text": "Tres meses siempre"
+        },
+        {
+          "id": "3",
+          "text": "Sin límite"
+        }
+      ],
+      "correctOptionId": "1",
+      "origin": "generated",
+      "explanation": "NEMO: hasta otro plazo igual."
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "topic": "Obligación de resolver y silencio",
+      "conceptId": "l39-a32-mitad",
+      "priority": "A",
+      "legalSource": {
+        "law": "Ley 39/2015",
+        "article": "32.1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+      },
+      "mnemonicIds": [
+        "s001-doble"
+      ],
+      "sourceSession": "S-001.2",
+      "id": "l39-a32-mitad-q",
+      "statement": "¿Cuál es el límite general de ampliación de un plazo de trámite, salvo precepto en contrario?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Otro plazo completo"
+        },
+        {
+          "id": "1",
+          "text": "Tres meses siempre"
+        },
+        {
+          "id": "2",
+          "text": "La mitad del plazo inicial."
+        },
+        {
+          "id": "3",
+          "text": "No cabe ampliación"
+        }
+      ],
+      "correctOptionId": "2",
+      "origin": "generated",
+      "explanation": "MANO: mitad más."
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "topic": "Obligación de resolver y silencio",
+      "conceptId": "l39-a24-pos",
+      "priority": "A",
+      "legalSource": {
+        "law": "Ley 39/2015",
+        "article": "24.1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+      },
+      "mnemonicIds": [],
+      "sourceSession": "S-001.2",
+      "id": "l39-a24-pos-q",
+      "statement": "¿Cuál es la regla general del silencio en procedimientos iniciados a solicitud?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Desestimatorio siempre"
+        },
+        {
+          "id": "1",
+          "text": "Caducidad"
+        },
+        {
+          "id": "2",
+          "text": "Estimatorio sin excepción"
+        },
+        {
+          "id": "3",
+          "text": "Estimatorio, salvo excepciones legales, de Derecho de la UE o internacional aplicable."
+        }
+      ],
+      "correctOptionId": "3",
+      "origin": "generated",
+      "explanation": "Solicitud: positivo como regla, no siempre."
+    },
+    {
+      "revision": 1,
+      "block": "III",
+      "topic": "Obligación de resolver y silencio",
+      "conceptId": "l39-a25-cad",
+      "priority": "A",
+      "legalSource": {
+        "law": "Ley 39/2015",
+        "article": "25.1.b",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+      },
+      "mnemonicIds": [],
+      "sourceSession": "S-001.2",
+      "id": "l39-a25-cad-q",
+      "statement": "¿Qué efecto tiene el vencimiento del plazo sin resolución notificada en procedimientos de oficio sancionadores o de intervención desfavorable?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Caducidad."
+        },
+        {
+          "id": "1",
+          "text": "Silencio positivo"
+        },
+        {
+          "id": "2",
+          "text": "Silencio negativo de una solicitud"
+        },
+        {
+          "id": "3",
+          "text": "Prórroga automática"
+        }
+      ],
+      "correctOptionId": "0",
+      "origin": "generated",
+      "explanation": "De oficio desfavorable: caducidad."
+    }
+  ],
+  "mnemonics": [
+    {
+      "id": "s001-ccs",
+      "revision": 1,
+      "word": "CIclista CON SIStema",
+      "description": "Cifrada, conjunta y sistemática.",
+      "type": "conceptual",
+      "status": "pending"
+    },
+    {
+      "id": "s001-ope",
+      "revision": 1,
+      "word": "OPE / OE",
+      "description": "Gastos: orgánica, programas y económica. Ingresos: orgánica y económica.",
+      "type": "conceptual",
+      "status": "pending"
+    },
+    {
+      "id": "s001-doble",
+      "revision": 1,
+      "word": "NEMO / MANO",
+      "description": "Art. 23 (NEMO): ampliación hasta otro plazo igual. Art. 32 (MANO): regla general de hasta la mitad.",
+      "type": "conceptual",
+      "status": "pending"
+    },
+    {
+      "id": "s001-nota",
+      "revision": 1,
+      "word": "NOTA",
+      "description": "N=2, T=1. Artículo 21: obligación de resolver.",
+      "type": "phonetic-number",
+      "status": "pending",
+      "number": "21"
+    }
+  ],
+  "visuals": []
+}
