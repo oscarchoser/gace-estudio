@@ -1,0 +1,442 @@
+[
+  {
+    "id": "s0012-v01",
+    "revision": 1,
+    "title": "Obligación de resolver",
+    "article": "21.1",
+    "cardIds": [
+      "l39-a21-ex-c"
+    ],
+    "block": "III",
+    "law": "Ley 39/2015",
+    "topic": "Procedimiento administrativo",
+    "session": "S-001.2",
+    "bloque": "III",
+    "titulo": "Obligación de resolver",
+    "norma": "Ley 39/2015 · arts. 21.1",
+    "sesion": "S-001.2",
+    "ficha": "1/9",
+    "secciones": [
+      {
+        "tipo": "texto",
+        "titulo": "Regla general",
+        "filas": [
+          "La Administración debe dictar resolución expresa y notificarla en todos los procedimientos.",
+          "En prescripción, renuncia, caducidad, desistimiento y desaparición sobrevenida del objeto, declara la circunstancia concurrente."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "titulo": "Excepciones",
+        "filas": [
+          "Terminación por pacto o convenio; ejercicio de derechos sujeto únicamente a declaración responsable o comunicación."
+        ]
+      },
+      {
+        "tipo": "memoriza",
+        "titulo": "MEMORIZA",
+        "filas": [
+          "PACO declara y comunica: pacto, convenio, declaración responsable y comunicación."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "titulo": "Responsabilidad",
+        "filas": [
+          "El personal encargado del despacho y los titulares de los órganos competentes para instruir y resolver son directamente responsables del cumplimiento del deber."
+        ]
+      },
+      {
+        "tipo": "trampas",
+        "titulo": "TRAMPAS",
+        "filas": [
+          "El silencio negativo no elimina la obligación de resolver."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s0012-v02",
+    "revision": 1,
+    "title": "Plazo máximo para resolver y notificar",
+    "article": "21.2–3",
+    "cardIds": [
+      "l39-a21-max-c",
+      "l39-a21-suple-c"
+    ],
+    "block": "III",
+    "law": "Ley 39/2015",
+    "topic": "Procedimiento administrativo",
+    "session": "S-001.2",
+    "bloque": "III",
+    "titulo": "Plazo máximo para resolver y notificar",
+    "norma": "Ley 39/2015 · arts. 21.2–3",
+    "sesion": "S-001.2",
+    "ficha": "2/9",
+    "secciones": [
+      {
+        "tipo": "texto",
+        "titulo": "Reglas esenciales",
+        "filas": [
+          "Se aplica el plazo fijado por la norma reguladora.",
+          "Límite general: seis meses, salvo norma con rango de ley o Derecho de la UE.",
+          "Si la norma no fija plazo: tres meses."
+        ]
+      },
+      {
+        "tipo": "memoriza",
+        "titulo": "MEMORIZA",
+        "filas": [
+          "NOTA = artículo 21."
+        ]
+      },
+      {
+        "tipo": "trampas",
+        "titulo": "TRAMPAS",
+        "filas": [
+          "No confundas el plazo máximo del procedimiento con los plazos de alegaciones, subsanación o recurso."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s0012-v03",
+    "revision": 1,
+    "title": "Inicio del cómputo y comunicación",
+    "article": "21.3–4",
+    "cardIds": [
+      "l39-a21-oficio-c",
+      "l39-a21-solic-c"
+    ],
+    "block": "III",
+    "law": "Ley 39/2015",
+    "topic": "Procedimiento administrativo",
+    "session": "S-001.2",
+    "bloque": "III",
+    "titulo": "Inicio del cómputo y comunicación",
+    "norma": "Ley 39/2015 · arts. 21.3–4",
+    "sesion": "S-001.2",
+    "ficha": "3/9",
+    "secciones": [
+      {
+        "tipo": "texto",
+        "titulo": "Inicio del cómputo",
+        "filas": [
+          "De oficio: fecha del acuerdo de iniciación.",
+          "A solicitud: entrada en el registro electrónico de la Administración u organismo competente para tramitar."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "titulo": "Comunicación",
+        "filas": [
+          "A solicitud, comunicar plazo máximo y efectos del silencio en diez días hábiles desde la recepción en el registro electrónico competente (regla general del art. 30)."
+        ]
+      },
+      {
+        "tipo": "memoriza",
+        "titulo": "MEMORIZA",
+        "filas": [
+          "TORO = 10 días hábiles."
+        ]
+      },
+      {
+        "tipo": "trampas",
+        "titulo": "TRAMPAS",
+        "filas": [
+          "El plazo máximo de oficio no empieza al día siguiente de la notificación."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s0012-v04",
+    "revision": 1,
+    "title": "Cómputo general de plazos",
+    "article": "29–30",
+    "cardIds": [],
+    "block": "III",
+    "law": "Ley 39/2015",
+    "topic": "Procedimiento administrativo",
+    "session": "S-001.2",
+    "bloque": "III",
+    "titulo": "Cómputo general de plazos",
+    "norma": "Ley 39/2015 · arts. 29–30",
+    "sesion": "S-001.2",
+    "ficha": "4/9",
+    "secciones": [
+      {
+        "tipo": "texto",
+        "titulo": "Regla base",
+        "filas": [
+          "Los términos y plazos obligan a Administración e interesados."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "titulo": "Horas y días",
+        "filas": [
+          "Horas hábiles; máximo 24 horas.",
+          "Días hábiles salvo ley o Derecho UE en contrario: excluye sábados, domingos y festivos.",
+          "Si son naturales, debe constar en la notificación."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "titulo": "Meses y años",
+        "filas": [
+          "Desde el día siguiente a notificación, publicación o silencio. Vence el día equivalente; si no existe, el último del mes."
+        ]
+      },
+      {
+        "tipo": "trampas",
+        "titulo": "TRAMPAS",
+        "filas": [
+          "Si el último día es inhábil, se prorroga al primer hábil siguiente. Si discrepan los calendarios del interesado y la sede, se considera inhábil (art. 30.6)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s0012-v05",
+    "revision": 1,
+    "title": "Registros electrónicos y cómputo",
+    "article": "31",
+    "cardIds": [],
+    "block": "III",
+    "law": "Ley 39/2015",
+    "topic": "Procedimiento administrativo",
+    "session": "S-001.2",
+    "bloque": "III",
+    "titulo": "Registros electrónicos y cómputo",
+    "norma": "Ley 39/2015 · arts. 31",
+    "sesion": "S-001.2",
+    "ficha": "5/9",
+    "secciones": [
+      {
+        "tipo": "texto",
+        "titulo": "Regla central",
+        "filas": [
+          "Fecha y hora oficial de la sede electrónica. Presentación todos los días durante 24 horas."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "titulo": "Consecuencias",
+        "filas": [
+          "Para plazos en días hábiles, presentación en inhábil: primera hora del primer hábil siguiente, salvo norma en contrario.",
+          "Se conserva el orden efectivo de presentación, anterior a lo presentado el primer hábil posterior.",
+          "Para la Administración, fecha y hora de presentación en registro; debe comunicarse el inicio efectivo."
+        ]
+      },
+      {
+        "tipo": "trampas",
+        "titulo": "TRAMPAS",
+        "filas": [
+          "Solo rige el calendario de la sede electrónica, no el doble calendario del art. 30.6."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s0012-v06",
+    "revision": 1,
+    "title": "Suspensión del plazo máximo",
+    "article": "22",
+    "cardIds": [
+      "l39-a22-inf-c"
+    ],
+    "block": "III",
+    "law": "Ley 39/2015",
+    "topic": "Procedimiento administrativo",
+    "session": "S-001.2",
+    "bloque": "III",
+    "titulo": "Suspensión del plazo máximo",
+    "norma": "Ley 39/2015 · arts. 22",
+    "sesion": "S-001.2",
+    "ficha": "6/9",
+    "secciones": [
+      {
+        "tipo": "texto",
+        "titulo": "Potestativa",
+        "filas": [
+          "Subsanación, pronunciamiento o procedimiento UE, informes preceptivos, pruebas técnicas, negociaciones de pacto o convenio y pronunciamiento judicial previo.",
+          "Informe preceptivo: desde petición hasta recepción, máximo tres meses; si no llega, continúa."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "titulo": "Obligatoria",
+        "filas": [
+          "Requerimiento entre Administraciones para anular o revisar actos; actuaciones complementarias; recusación."
+        ]
+      },
+      {
+        "tipo": "memoriza",
+        "titulo": "MEMORIZA",
+        "filas": [
+          "Reyes compran relojes."
+        ]
+      },
+      {
+        "tipo": "trampas",
+        "titulo": "TRAMPAS",
+        "filas": [
+          "Informe preceptivo no significa suspensión obligatoria. Suspender detiene el reloj."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s0012-v07",
+    "revision": 1,
+    "title": "Ampliación y urgencia",
+    "article": "23, 32, 33",
+    "cardIds": [
+      "l39-a23-doble-c",
+      "l39-a32-mitad-c"
+    ],
+    "block": "III",
+    "law": "Ley 39/2015",
+    "topic": "Procedimiento administrativo",
+    "session": "S-001.2",
+    "bloque": "III",
+    "titulo": "Ampliación y urgencia",
+    "norma": "Ley 39/2015 · arts. 23, 32, 33",
+    "sesion": "S-001.2",
+    "ficha": "7/9",
+    "secciones": [
+      {
+        "tipo": "texto",
+        "titulo": "Art. 23",
+        "filas": [
+          "Excepcional, agotados medios personales y materiales. Ampliación hasta otro plazo igual. Acuerdo motivado y notificado; no cabe recurso."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "titulo": "Art. 32",
+        "filas": [
+          "Hasta la mitad del plazo, salvo precepto en contrario. Sin perjudicar derechos de terceros. Petición y decisión antes del vencimiento. No cabe recurso contra el acuerdo."
+        ]
+      },
+      {
+        "tipo": "memoriza",
+        "titulo": "MEMORIZA",
+        "filas": [
+          "NEMO = 23; MANO = 32."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "titulo": "Urgencia",
+        "filas": [
+          "Por interés público, reduce a la mitad los plazos ordinarios salvo presentación de solicitudes y recursos. No cabe recurso contra el acuerdo."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s0012-v08",
+    "revision": 1,
+    "title": "Silencio administrativo (I)",
+    "article": "24.1",
+    "cardIds": [
+      "l39-a24-pos-c"
+    ],
+    "block": "III",
+    "law": "Ley 39/2015",
+    "topic": "Procedimiento administrativo",
+    "session": "S-001.2",
+    "bloque": "III",
+    "titulo": "Silencio administrativo (I)",
+    "norma": "Ley 39/2015 · arts. 24.1",
+    "sesion": "S-001.2",
+    "ficha": "8/9",
+    "secciones": [
+      {
+        "tipo": "texto",
+        "titulo": "Regla general",
+        "filas": [
+          "A solicitud, silencio estimatorio, salvo excepciones legales, de Derecho UE o internacional aplicable."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "titulo": "Negativo",
+        "filas": [
+          "Petición; transferencia de facultades relativas a dominio o servicio público; actividades dañinas para el medio ambiente; responsabilidad patrimonial; impugnación y revisión de oficio a solicitud."
+        ]
+      },
+      {
+        "tipo": "memoriza",
+        "titulo": "MEMORIZA",
+        "filas": [
+          "Pedro domina servicios; medio responsable, impugna y revisa."
+        ]
+      },
+      {
+        "tipo": "trampas",
+        "titulo": "TRAMPAS",
+        "filas": [
+          "Doble silencio positivo: alzada contra desestimación presunta de solicitud, excepto las cuatro materias anteriores a impugnación y revisión."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s0012-v09",
+    "revision": 1,
+    "title": "Silencio administrativo (II)",
+    "article": "24.3–4, 25",
+    "cardIds": [
+      "l39-a25-cad-c"
+    ],
+    "block": "III",
+    "law": "Ley 39/2015",
+    "topic": "Procedimiento administrativo",
+    "session": "S-001.2",
+    "bloque": "III",
+    "titulo": "Silencio administrativo (II)",
+    "norma": "Ley 39/2015 · arts. 24.3–4, 25",
+    "sesion": "S-001.2",
+    "ficha": "9/9",
+    "secciones": [
+      {
+        "tipo": "texto",
+        "titulo": "Resolución posterior",
+        "filas": [
+          "Positivo: solo confirmatoria. Negativo: resolución sin vinculación al silencio."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "titulo": "Certificado",
+        "filas": [
+          "De oficio: 15 días hábiles desde expiración del plazo máximo. A petición: 15 días hábiles desde el día siguiente a entrada en registro competente. Acredita, no crea el silencio."
+        ]
+      },
+      {
+        "tipo": "memoriza",
+        "titulo": "MEMORIZA",
+        "filas": [
+          "TELA = 15 días hábiles."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "titulo": "De oficio",
+        "filas": [
+          "Posibles derechos favorables: desestimación de pretensiones de comparecidos. Sancionadores o intervención desfavorable: caducidad y archivo."
+        ]
+      },
+      {
+        "tipo": "trampas",
+        "titulo": "TRAMPAS",
+        "filas": [
+          "Caducidad no equivale a prescripción."
+        ]
+      }
+    ]
+  }
+]
