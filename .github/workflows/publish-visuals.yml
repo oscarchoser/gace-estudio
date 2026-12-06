@@ -1,0 +1,38 @@
+name: Publish visual catalog
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'materials/visual-source-*.json'
+      - 'scripts/build_visuals.py'
+      - '.github/workflows/publish-visuals.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: visual-catalog
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y fonts-lato python3-pil
+      - run: /usr/bin/python3 scripts/build_visuals.py
+      - run: |
+          /usr/bin/python3 - <<'PY'
+          import json,base64,io
+          from PIL import Image
+          p=json.load(open('materials/catalog.json'))
+          assert len(p['visuals'])>=9
+          for v in p['visuals']:
+              im=Image.open(io.BytesIO(base64.b64decode(v['png'].split(',',1)[1])))
+              assert im.size==(1240,1754)
+              im.verify()
+          print('Validated',len(p['visuals']),'PNG files')
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add materials/catalog.json
+          if ! git diff --cached --quiet; then git commit -m "Publish generated visual catalog"; git push origin main; fi
